@@ -81,10 +81,11 @@ Crea un servidor en tu ordenador y que tus amigos se unan. **Sin cuentas ni prog
 
 ## 📥 Instalar
 
-**Opción fácil: instalador**
-1. Descarga **[Sierra4x4-Instalador.exe](https://github.com/bonaquegar-sudo/sierra-4x4/releases/latest/download/Sierra4x4-Instalador.exe)**.
-2. Ábrelo y pulsa **Instalar**. Crea accesos directos en el escritorio y en el menú Inicio, y no necesita permisos de administrador.
-3. Para quitarlo: *Configuración → Aplicaciones → Sierra 4x4 → Desinstalar*.
+**Opción fácil: instalador y actualizador rápido (~94 KB)**
+1. Descarga **[Sierra4x4-Instalador.exe](https://github.com/bonaquegar-sudo/sierra-4x4/releases/latest/download/Sierra4x4-Instalador.exe)** (solo pesa ~94 KB).
+2. Ábrelo y pulsa **Instalar**: descarga automáticamente la **última versión** directamente desde GitHub a máxima velocidad, crea accesos directos en el escritorio y en el menú Inicio, y no necesita permisos de administrador.
+3. **Para actualizar en segundos en futuras versiones:** abre **Actualizar Sierra 4x4** en el menú Inicio (o vuelve a abrir el mismo `Sierra4x4-Instalador.exe`): detecta si hay versión nueva y solo sustituye los archivos modificados.
+4. Para quitarlo: *Configuración → Aplicaciones → Sierra 4x4 → Desinstalar*.
 
 **Opción portable:** descarga el [.zip](https://github.com/bonaquegar-sudo/sierra-4x4/releases/latest/download/Sierra4x4-Windows.zip), descomprímelo y abre `Sierra4x4.exe`.
 
