@@ -1,12 +1,15 @@
 <div align="center">
 
-# 🏔️ SIERRA 4x4
+<img src="docs/icono.png" width="140" alt="Icono de Sierra 4x4">
+
+# SIERRA 4x4
 
 ### Supervivencia, exploración y todoterreno en una sierra low-poly
 
 **Conduce, caza, acampa, cúrate, duerme… y juega con tus amigos o contra ellos.**
 
-[![Descargar](https://img.shields.io/badge/⬇_DESCARGAR-Windows_64--bit-D9822B?style=for-the-badge)](../../releases/latest)
+[![Instalador](https://img.shields.io/badge/⬇_INSTALADOR-Windows-D9822B?style=for-the-badge)](https://github.com/bonaquegar-sudo/sierra-4x4/releases/latest/download/Sierra4x4-Instalador.exe)
+[![Portable](https://img.shields.io/badge/ZIP-Portable-555?style=for-the-badge)](https://github.com/bonaquegar-sudo/sierra-4x4/releases/latest/download/Sierra4x4-Windows.zip)
 ![Unity](https://img.shields.io/badge/Unity_6-URP-222?style=for-the-badge&logo=unity)
 ![Multijugador](https://img.shields.io/badge/Multijugador-hasta_10-6B7B3A?style=for-the-badge)
 ![PvP](https://img.shields.io/badge/PvP-Captura_de_banderas-C8382A?style=for-the-badge)
@@ -77,9 +80,23 @@ Crea un servidor en tu ordenador y que tus amigos se unan. **Sin cuentas ni prog
 
 ## 📥 Instalar
 
-1. Descarga el `.zip` de la [última versión](../../releases/latest).
-2. Descomprímelo.
-3. Abre **`Sierra4x4.exe`**. Si Windows avisa, pulsa *Más información → Ejecutar de todas formas*.
+**Opción fácil: instalador**
+1. Descarga **[Sierra4x4-Instalador.exe](https://github.com/bonaquegar-sudo/sierra-4x4/releases/latest/download/Sierra4x4-Instalador.exe)**.
+2. Ábrelo y pulsa **Instalar**. Crea accesos directos en el escritorio y en el menú Inicio, y no necesita permisos de administrador.
+3. Para quitarlo: *Configuración → Aplicaciones → Sierra 4x4 → Desinstalar*.
+
+**Opción portable:** descarga el [.zip](https://github.com/bonaquegar-sudo/sierra-4x4/releases/latest/download/Sierra4x4-Windows.zip), descomprímelo y abre `Sierra4x4.exe`.
+
+### ⚠️ «Windows protegió su PC» / «Este archivo no se descarga normalmente»
+
+El juego **no tiene virus**: está analizado con Microsoft Defender. Windows y los navegadores avisan con *cualquier* programa nuevo que no esté firmado con un certificado de pago.
+
+| Dónde sale el aviso | Qué hacer |
+|---|---|
+| **Chrome** al descargar | Pulsa la descarga → **Conservar** |
+| **Edge** al descargar | **⋯ → Conservar → Mostrar más → Conservar de todas formas** |
+| **SmartScreen** al abrir | **Más información → Ejecutar de todas formas** |
+| El `.exe` del zip no abre | Clic derecho en el `.zip` → **Propiedades → Desbloquear**, y descomprime otra vez |
 
 **Requisitos:** Windows 10/11 de 64 bits y una gráfica dedicada (recomendada).
 
