@@ -59,10 +59,10 @@ Crea un servidor en tu ordenador y que tus amigos se unan. **Sin cuentas ni prog
   - **Gana quien tenga las 3 a la vez.** Si mueres, sueltas las banderas donde caes.
   - Cada jugador tiene su campamento, su coche y una **caja personal limitada**: el resto lo encuentras por el mapa.
 
-**Cómo jugar con amigos**
-1. El anfitrión pulsa **Crear servidor** y elige el modo.
-2. En la misma red, los demás lo ven en **Unirse a un servidor**.
-3. Por internet: usad una VPN tipo **Radmin VPN** o **ZeroTier**, o abrid el puerto **UDP 27015** en el router del anfitrión.
+**Cómo jugar con amigos (sin VPN)**
+1. El anfitrión pulsa **Crear servidor**, elige el modo y obtiene un **código de sala** (p. ej. `ABC-123`, copiado automáticamente al portapapeles).
+2. Los demás entran en **Unirse a un servidor**, escriben el código y conectan directamente — **sin VPN ni abrir puertos**.
+3. En la misma red local (LAN) la partida también aparece automáticamente en la lista.
 
 ## ⌨️ Controles
 
