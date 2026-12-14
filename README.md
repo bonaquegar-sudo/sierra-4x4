@@ -39,14 +39,14 @@
 
 | | |
 |---|---|
-| 🚙 **15 todoterrenos** | Jeeps, pickups, doble cabina, camión de expedición, mini 4x4, SUV, militares… cada uno con 5 versiones. |
-| 🔧 **Taller modular** | Motor, neumáticos, llantas, suspensión, bitono, decoraciones (rally, camuflaje, óxido), lunas tintadas, defensa, cabrestante, estribos, aletines, jaula, rotativo, baca, tienda de techo, canoa… |
+| 🚙 **35 todoterrenos** | Jeeps, pickups, camión militar 6x6, autocaravana 4x4, buggy, rally Grupo B, blindado, Trophy Truck, Unimog, UTV, anfibio gigante… cada uno con 5 versiones (175 en total) y plazas para amigos (2/4/6). |
+| 🔧 **Taller modular** | Motor, neumáticos, llantas, suspensión, bitono, 8 decoraciones integradas en pintura (franjas deportivas, retro tricolor, rally, camuflaje bosque/desierto), lunas tintadas, defensa, cabrestante, estribos, aletines, jaula, rotativo, baca, tienda de techo, canoa… |
 | 🩹 **Salud realista por partes** | Cabeza, torso, brazos y piernas. Hemorragias, fracturas, esguinces, traumatismos, quemaduras, mordeduras, infecciones, envenenamiento… y cada medicina cura lo suyo. |
-| 😴 **Sueño necesario** | Si no duermes: parpadeos, cabezadas, puntería peor… y acabas cayendo rendido. Cama, tienda, saco, coche o el suelo. |
-| 🔫 **Armería** | Coge armas y personalízalas: miras (punto rojo, 4x, 8x), silenciador, compensador, culatas, bípode, linterna y acabados. Con efectos reales. |
-| 🗺️ **Exploración** | 49 alijos marcados con banderines naranjas en lo alto de los cerros y lugares por descubrir. |
+| 😴 **Sueño con paso rápido del tiempo** | Tumbado descansando mientras el cielo y el reloj avanzan en cámara rápida. Cama, tienda, saco, coche o el suelo. |
+| 🔫 **Armería (25 armas + cargadores)** | Pistola 9mm, Revólver .357, Subfusil, Fusil de asalto, AK, Palanquero, DMR, Francotirador .308, Escopeta táctica, Recortada, Ballestas y cuerpo a cuerpo. Cargadores con recarga (`R`), mira de punto rojo réflex real, visores 4x/8x, silenciador y acabados. |
+| 🗺️ **Rutas por dificultad y exploración** | Caminos Fáciles (verde), Medios (ámbar) y Difíciles 4L (rojo) con carteles señalizadores 3D y 49 alijos escondidos. |
 | 💾 **Partidas guardadas** | Guardado automático y manual. |
-| 🌦️ **Mundo vivo** | Ciclo día/noche, lluvia y tormentas, fauna (ciervos, jabalíes, lobos, cabras…), pájaros, mariposas y hojas que caen. |
+| 🌦️ **Mundo vivo y sigilo** | Ciclo día/noche, lluvia y tormentas, audio natural renovado, agacharse (`C`) para cazar con sigilo y fauna que siente tu presencia y rodea árboles. |
 
 ## 👥 Multijugador
 
@@ -68,12 +68,13 @@ Crea un servidor en tu ordenador y que tus amigos se unan. **Sin cuentas ni prog
 
 | Tecla | Acción | Tecla | Acción |
 |---|---|---|---|
-| `WASD` | Moverse | `F` | Conducir |
-| `Shift` | Correr | `E` | Usar |
+| `WASD` | Moverse | `F` | Conducir / subir de pasajero |
+| `Shift` | Correr | `C` / `Ctrl` | Agacharse (sigilo) |
+| `R` | Recargar arma | `E` | Usar |
 | `V` | Cámara 1ª / 3ª persona | `Tab` / `I` | Inventario |
-| `K` | Salud | `Z` | Dormir |
+| `K` | Salud | `X` | Dormir (paso rápido del tiempo) |
 | `M` | Mapa | `1-9` | Barra rápida |
-| `Clic izq.` | Disparar / usar | `Clic der.` | Apuntar |
+| `Clic izq.` | Disparar / usar | `Clic der.` | Apuntar (mira / punto rojo / visor) |
 | `F1` | Ayuda | `Esc` | Pausa, guardar y ajustes |
 
 *Todas las teclas se pueden cambiar en Ajustes.*
