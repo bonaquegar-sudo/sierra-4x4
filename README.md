@@ -44,6 +44,7 @@
 | 🩹 **Salud realista por partes** | Cabeza, torso, brazos y piernas. Hemorragias, fracturas, esguinces, traumatismos, quemaduras, mordeduras, infecciones, envenenamiento… y cada medicina cura lo suyo. |
 | 😴 **Sueño con paso rápido del tiempo** | Tumbado descansando mientras el cielo y el reloj avanzan en cámara rápida. Cama, tienda, saco, coche o el suelo. |
 | 🔫 **Armería (25 armas + cargadores)** | Pistola 9mm, Revólver .357, Subfusil, Fusil de asalto, AK, Palanquero, DMR, Francotirador .308, Escopeta táctica, Recortada, Ballestas y cuerpo a cuerpo. Cargadores con recarga (`R`), mira de punto rojo réflex real, visores 4x/8x, silenciador y acabados. |
+| 🐶 **Perro compañero personalizable** | Caseta en el patio del cortijo con **10 razas** (Pastor Alemán, Golden, Husky, Podenco, Mastín, Border Collie, Beagle, Labrador, Perro de Agua, Galgo), pelajes, collares, pañuelo, jersey de lana, chaleco táctico (+botín), gafas de aviador y sombreros. Ruleta radial (`T`) con 8 órdenes (Seguir, Buscar materiales, Rastrear alijos/fauna, Vigilar contra lobos/jabalíes, Cobrar presas, Sentar, Acariciar, Venir) y sube contigo al 4x4. |
 | 🗺️ **Rutas por dificultad y exploración** | Caminos Fáciles (verde), Medios (ámbar) y Difíciles 4L (rojo) con carteles señalizadores 3D y 49 alijos escondidos. |
 | 💾 **Partidas guardadas** | Guardado automático y manual. |
 | 🌦️ **Mundo vivo y sigilo** | Ciclo día/noche, lluvia y tormentas, audio natural renovado, agacharse (`C`) para cazar con sigilo y fauna que siente tu presencia y rodea árboles. |
@@ -73,18 +74,19 @@ Crea un servidor en tu ordenador y que tus amigos se unan. **Sin cuentas ni prog
 | `R` | Recargar arma | `E` | Usar |
 | `V` | Cámara 1ª / 3ª persona | `Tab` / `I` | Inventario |
 | `K` | Salud | `X` | Dormir (paso rápido del tiempo) |
-| `M` | Mapa | `1-9` | Barra rápida |
+| `T` | Ruleta de órdenes del perro | `M` | Mapa |
+| `1-9` | Barra rápida | `F1` | Ayuda |
 | `Clic izq.` | Disparar / usar | `Clic der.` | Apuntar (mira / punto rojo / visor) |
-| `F1` | Ayuda | `Esc` | Pausa, guardar y ajustes |
+| `Esc` | Pausa, guardar y ajustes | `F11` | Pantalla completa / ventana |
 
 *Todas las teclas se pueden cambiar en Ajustes.*
 
 ## 📥 Instalar
 
-**Opción fácil: instalador y actualizador rápido (~94 KB)**
-1. Descarga **[Sierra4x4-Instalador.exe](https://github.com/bonaquegar-sudo/sierra-4x4/releases/latest/download/Sierra4x4-Instalador.exe)** (solo pesa ~94 KB).
-2. Ábrelo y pulsa **Instalar**: descarga automáticamente la **última versión** directamente desde GitHub a máxima velocidad, crea accesos directos en el escritorio y en el menú Inicio, y no necesita permisos de administrador.
-3. **Para actualizar en segundos en futuras versiones:** abre **Actualizar Sierra 4x4** en el menú Inicio (o vuelve a abrir el mismo `Sierra4x4-Instalador.exe`): detecta si hay versión nueva y solo sustituye los archivos modificados.
+**Opción fácil: instalador y actualizador inteligente (~95 KB)**
+1. Descarga **[Sierra4x4-Instalador.exe](https://github.com/bonaquegar-sudo/sierra-4x4/releases/latest/download/Sierra4x4-Instalador.exe)** (solo pesa ~95 KB).
+2. Si no tienes el juego, pulsa **Instalar**: descarga automáticamente la **última versión** desde GitHub a máxima velocidad, crea accesos directos en el escritorio y en el menú Inicio, y no necesita permisos de administrador.
+3. **Si ya tienes el juego instalado, se actualiza solo:** detecta tu carpeta automáticamente, cambia a modo **Actualizar**, conserva tus partidas guardadas y solo sustituye los archivos modificados en segundos (también puedes usar el acceso **Actualizar Sierra 4x4** en el menú Inicio).
 4. Para quitarlo: *Configuración → Aplicaciones → Sierra 4x4 → Desinstalar*.
 
 **Opción portable:** descarga el [.zip](https://github.com/bonaquegar-sudo/sierra-4x4/releases/latest/download/Sierra4x4-Windows.zip), descomprímelo y abre `Sierra4x4.exe`.
